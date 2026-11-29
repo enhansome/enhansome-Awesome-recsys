@@ -324,7 +324,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T08:53:56Z",
-                "open_issues": 24,
+                "open_issues": 28,
                 "owner": "PreferredAI",
                 "repo": "cornac",
                 "stars": 1065,
@@ -393,7 +393,7 @@
                 "open_issues": 6,
                 "owner": "xei",
                 "repo": "recommender-system-tutorial",
-                "stars": 219,
+                "stars": 220,
                 "topics": [
                   "information-retrieval",
                   "keras",
@@ -628,7 +628,7 @@
             "open_issues": 1,
             "owner": "hongleizhang",
             "repo": "RSPapers",
-            "stars": 6515,
+            "stars": 6516,
             "topics": [
               "collaborative-filtering",
               "deep-learning",
@@ -717,7 +717,7 @@
             "open_issues": 1,
             "owner": "guyulongcs",
             "repo": "Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
-            "stars": 2637,
+            "stars": 2638,
             "topics": [
               "advertising",
               "ctr",
@@ -757,7 +757,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:27:46.143Z",
+    "last_updated": "2026-11-29T09:28:53.514Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of recommnedation system topics",
