@@ -63,7 +63,7 @@
                 "open_issues": 166,
                 "owner": "lyst",
                 "repo": "lightfm",
-                "stars": 5120,
+                "stars": 5121,
                 "topics": [
                   "learning-to-rank",
                   "machine-learning",
@@ -91,7 +91,7 @@
                 "open_issues": 359,
                 "owner": "RUCAIBox",
                 "repo": "RecBole",
-                "stars": 4627,
+                "stars": 4628,
                 "topics": [
                   "collaborative-filtering",
                   "ctr-prediction",
@@ -124,7 +124,7 @@
                 "open_issues": 103,
                 "owner": "benfred",
                 "repo": "implicit",
-                "stars": 3841,
+                "stars": 3842,
                 "topics": [
                   "collaborative-filtering",
                   "machine-learning",
@@ -323,7 +323,7 @@
                 "id": 141242285,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T08:53:56Z",
+                "last_commit": "2026-11-30T01:38:44Z",
                 "open_issues": 28,
                 "owner": "PreferredAI",
                 "repo": "cornac",
@@ -589,7 +589,7 @@
             "open_issues": 239,
             "owner": "recommenders-team",
             "repo": "recommenders",
-            "stars": 22015,
+            "stars": 22020,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -658,7 +658,7 @@
             "open_issues": 3,
             "owner": "wzhe06",
             "repo": "Reco-papers",
-            "stars": 3576,
+            "stars": 3577,
             "topics": [
               "deep-learning",
               "exploration-exploitation",
@@ -717,7 +717,7 @@
             "open_issues": 1,
             "owner": "guyulongcs",
             "repo": "Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
-            "stars": 2638,
+            "stars": 2639,
             "topics": [
               "advertising",
               "ctr",
@@ -757,7 +757,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:28:53.514Z",
+    "last_updated": "2026-11-30T10:37:37.639Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of recommnedation system topics",
