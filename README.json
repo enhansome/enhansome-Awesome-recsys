@@ -124,7 +124,7 @@
                 "open_issues": 103,
                 "owner": "benfred",
                 "repo": "implicit",
-                "stars": 3842,
+                "stars": 3843,
                 "topics": [
                   "collaborative-filtering",
                   "machine-learning",
@@ -323,8 +323,8 @@
                 "id": 141242285,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T01:38:44Z",
-                "open_issues": 28,
+                "last_commit": "2026-12-01T14:23:55Z",
+                "open_issues": 24,
                 "owner": "PreferredAI",
                 "repo": "cornac",
                 "stars": 1065,
@@ -585,11 +585,11 @@
             "id": 149430917,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-05T17:58:11Z",
-            "open_issues": 239,
+            "last_commit": "2026-11-30T17:59:13Z",
+            "open_issues": 232,
             "owner": "recommenders-team",
             "repo": "recommenders",
-            "stars": 22020,
+            "stars": 22023,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -686,7 +686,7 @@
             "open_issues": 1,
             "owner": "robi56",
             "repo": "Deep-Learning-for-Recommendation-Systems",
-            "stars": 2892,
+            "stars": 2893,
             "topics": [
               "collaborative-filtering",
               "deep-learning",
@@ -757,7 +757,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:37:37.639Z",
+    "last_updated": "2026-12-01T18:06:45.000Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of recommnedation system topics",
