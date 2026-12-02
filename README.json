@@ -21,7 +21,7 @@
                 "open_issues": 62,
                 "owner": "shenweichen",
                 "repo": "DeepCTR",
-                "stars": 8049,
+                "stars": 8051,
                 "topics": [
                   "autoint",
                   "click-through-rate",
@@ -91,7 +91,7 @@
                 "open_issues": 359,
                 "owner": "RUCAIBox",
                 "repo": "RecBole",
-                "stars": 4628,
+                "stars": 4630,
                 "topics": [
                   "collaborative-filtering",
                   "ctr-prediction",
@@ -121,10 +121,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-05-08T19:01:37Z",
-                "open_issues": 103,
+                "open_issues": 104,
                 "owner": "benfred",
                 "repo": "implicit",
-                "stars": 3843,
+                "stars": 3844,
                 "topics": [
                   "collaborative-filtering",
                   "machine-learning",
@@ -209,7 +209,7 @@
                 "open_issues": 124,
                 "owner": "metarank",
                 "repo": "metarank",
-                "stars": 2460,
+                "stars": 2462,
                 "topics": [
                   "automl",
                   "data-engineering",
@@ -323,11 +323,11 @@
                 "id": 141242285,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T14:23:55Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-02T13:37:24Z",
+                "open_issues": 26,
                 "owner": "PreferredAI",
                 "repo": "cornac",
-                "stars": 1065,
+                "stars": 1066,
                 "topics": [
                   "collaborative-filtering",
                   "matrix-factorization",
@@ -589,7 +589,7 @@
             "open_issues": 232,
             "owner": "recommenders-team",
             "repo": "recommenders",
-            "stars": 22023,
+            "stars": 22026,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -757,7 +757,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:06:45.000Z",
+    "last_updated": "2026-12-02T23:22:45.658Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of recommnedation system topics",

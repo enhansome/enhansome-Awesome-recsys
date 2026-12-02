@@ -276,17 +276,17 @@
 
 ### Implementations
 
-* <https://github.com/shenweichen/DeepCTR> ⭐ 8,049 | 🐛 62 | 🌐 Python | 📅 2026-10-11
+* <https://github.com/shenweichen/DeepCTR> ⭐ 8,051 | 🐛 62 | 🌐 Python | 📅 2026-10-11
 * <https://github.com/lyst/lightfm> ⭐ 5,121 | 🐛 166 | 🌐 Python | 📅 2024-07-24
-* <https://github.com/RUCAIBox/RecBole> ⭐ 4,628 | 🐛 359 | 🌐 Python | 📅 2026-11-23
-* <https://github.com/benfred/implicit> ⭐ 3,843 | 🐛 103 | 🌐 Python | 📅 2026-05-08
+* <https://github.com/RUCAIBox/RecBole> ⭐ 4,630 | 🐛 359 | 🌐 Python | 📅 2026-11-23
+* <https://github.com/benfred/implicit> ⭐ 3,844 | 🐛 104 | 🌐 Python | 📅 2026-05-08
 * <https://github.com/maciejkula/spotlight> ⭐ 3,041 | 🐛 73 | 🌐 Python | 📅 2022-12-21
 * <https://github.com/tensorflow/ranking/> ⚠️ Archived
-* <https://github.com/metarank/metarank> ⭐ 2,460 | 🐛 124 | 🌐 Scala | 📅 2026-10-06
+* <https://github.com/metarank/metarank> ⭐ 2,462 | 🐛 124 | 🌐 Scala | 📅 2026-10-06
 * <https://github.com/tensorflow/recommenders> ⭐ 2,040 | 🐛 281 | 🌐 Python | 📅 2026-11-11 [quick start](https://www.tensorflow.org/recommenders/examples/quickstart)
 * <https://github.com/jfkirk/tensorrec> ⭐ 1,297 | 🐛 40 | 🌐 Python | 📅 2023-05-22
 * <https://github.com/linkedin/detext> ⭐ 1,264 | 🐛 8 | 🌐 Python | 📅 2023-03-02
-* <https://github.com/PreferredAI/cornac/> ⭐ 1,065 | 🐛 24 | 🌐 Python | 📅 2026-12-01
+* <https://github.com/PreferredAI/cornac/> ⭐ 1,066 | 🐛 26 | 🌐 Python | 📅 2026-12-02
 * <https://github.com/etlundquist/rankfm> ⭐ 174 | 🐛 20 | 🌐 Python | 📅 2024-08-14
 * <https://github.com/ShopRunner/collie_recs/>
 
@@ -520,7 +520,7 @@ RecSys 2020 (<https://slideslive.com/acmrecsys>)
 
 ## Other Awesone list
 
-* <https://github.com/microsoft/recommenders> ⭐ 22,023 | 🐛 232 | 🌐 Python | 📅 2026-11-30
+* <https://github.com/microsoft/recommenders> ⭐ 22,026 | 🐛 232 | 🌐 Python | 📅 2026-11-30
 * <https://github.com/hongleizhang/RSPapers> ⭐ 6,516 | 🐛 1 | 📅 2026-10-26
 * <https://github.com/wzhe06/Reco-papers> ⭐ 3,577 | 🐛 3 | 🌐 Python | 📅 2025-10-16
 * <https://github.com/robi56/Deep-Learning-for-Recommendation-Systems> ⭐ 2,893 | 🐛 1 | 📅 2020-02-27
@@ -536,4 +536,4 @@ RecSys 2020 (<https://slideslive.com/acmrecsys>)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
