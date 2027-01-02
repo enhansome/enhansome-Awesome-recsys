@@ -276,23 +276,23 @@
 
 ### Implementations
 
-* <https://github.com/shenweichen/DeepCTR> ⭐ 8,051 | 🐛 62 | 🌐 Python | 📅 2026-10-11
-* <https://github.com/lyst/lightfm> ⭐ 5,121 | 🐛 166 | 🌐 Python | 📅 2024-07-24
-* <https://github.com/RUCAIBox/RecBole> ⭐ 4,630 | 🐛 359 | 🌐 Python | 📅 2026-11-23
-* <https://github.com/benfred/implicit> ⭐ 3,844 | 🐛 104 | 🌐 Python | 📅 2026-05-08
-* <https://github.com/maciejkula/spotlight> ⭐ 3,041 | 🐛 73 | 🌐 Python | 📅 2022-12-21
+* <https://github.com/shenweichen/DeepCTR> ⭐ 8,048 | 🐛 62 | 🌐 Python | 📅 2026-10-11
+* <https://github.com/lyst/lightfm> ⭐ 5,122 | 🐛 167 | 🌐 Python | 📅 2024-07-24
+* <https://github.com/RUCAIBox/RecBole> ⭐ 4,652 | 🐛 365 | 🌐 Python | 📅 2026-12-29
+* <https://github.com/benfred/implicit> ⭐ 3,853 | 🐛 113 | 🌐 Python | 📅 2026-05-08
+* <https://github.com/maciejkula/spotlight> ⭐ 3,042 | 🐛 73 | 🌐 Python | 📅 2022-12-21
 * <https://github.com/tensorflow/ranking/> ⚠️ Archived
-* <https://github.com/metarank/metarank> ⭐ 2,462 | 🐛 124 | 🌐 Scala | 📅 2026-10-06
-* <https://github.com/tensorflow/recommenders> ⭐ 2,040 | 🐛 281 | 🌐 Python | 📅 2026-11-11 [quick start](https://www.tensorflow.org/recommenders/examples/quickstart)
+* <https://github.com/metarank/metarank> ⭐ 2,473 | 🐛 96 | 🌐 Scala | 📅 2026-12-29
+* <https://github.com/tensorflow/recommenders> ⭐ 2,039 | 🐛 283 | 🌐 Python | 📅 2026-12-21 [quick start](https://www.tensorflow.org/recommenders/examples/quickstart)
 * <https://github.com/jfkirk/tensorrec> ⭐ 1,297 | 🐛 40 | 🌐 Python | 📅 2023-05-22
 * <https://github.com/linkedin/detext> ⭐ 1,264 | 🐛 8 | 🌐 Python | 📅 2023-03-02
-* <https://github.com/PreferredAI/cornac/> ⭐ 1,066 | 🐛 26 | 🌐 Python | 📅 2026-12-02
+* <https://github.com/PreferredAI/cornac/> ⭐ 1,074 | 🐛 22 | 🌐 Python | 📅 2026-12-30
 * <https://github.com/etlundquist/rankfm> ⭐ 174 | 🐛 20 | 🌐 Python | 📅 2024-08-14
 * <https://github.com/ShopRunner/collie_recs/>
 
 ### competition and hands-on
 
-* [Build a recommendation system with TensorFlow and Keras `two tower`](https://github.com/xei/recommender-system-tutorial/blob/main/recommender_system_tutorial.ipynb) ⭐ 220 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-03-03
+* [Build a recommendation system with TensorFlow and Keras `two tower`](https://github.com/xei/recommender-system-tutorial/blob/main/recommender_system_tutorial.ipynb) ⭐ 219 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-03-03
 * <https://github.com/hojinYang/spotify_recSys_challenge_2018> ⭐ 67 | 🐛 1 | 🌐 Python | 📅 2021-02-22
 * [recsys\_autoencoders](https://github.com/marlesson/recsys_autoencoders) ⭐ 53 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-11-28
 * -> [tfrs-movierec-serving](https://github.com/hojinYang/tfrs-movierec-serving) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2020-11-16
@@ -300,7 +300,7 @@
 
 ## Datasets
 
-* <https://github.com/RUCAIBox/RecSysDatasets> ⭐ 1,270 | 🐛 34 | 🌐 Python | 📅 2024-09-05
+* <https://github.com/RUCAIBox/RecSysDatasets> ⭐ 1,271 | 🐛 34 | 🌐 Python | 📅 2024-09-05
 * <https://www.kaggle.com/retailrocket/ecommerce-dataset>
 * <https://gist.github.com/entaroadun/1653794>
 * 30music / impresions / tv audience - <https://recsys.deib.polimi.it/datasets/>
@@ -520,11 +520,11 @@ RecSys 2020 (<https://slideslive.com/acmrecsys>)
 
 ## Other Awesone list
 
-* <https://github.com/microsoft/recommenders> ⭐ 22,026 | 🐛 232 | 🌐 Python | 📅 2026-11-30
+* <https://github.com/microsoft/recommenders> ⭐ 22,059 | 🐛 220 | 🌐 Python | 📅 2026-12-30
 * <https://github.com/hongleizhang/RSPapers> ⭐ 6,516 | 🐛 1 | 📅 2026-10-26
-* <https://github.com/wzhe06/Reco-papers> ⭐ 3,577 | 🐛 3 | 🌐 Python | 📅 2025-10-16
-* <https://github.com/robi56/Deep-Learning-for-Recommendation-Systems> ⭐ 2,893 | 🐛 1 | 📅 2020-02-27
-* <https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising> ⭐ 2,639 | 🐛 1 | 🌐 Python | 📅 2026-11-28
+* <https://github.com/wzhe06/Reco-papers> ⭐ 3,574 | 🐛 3 | 🌐 Python | 📅 2025-10-16
+* <https://github.com/robi56/Deep-Learning-for-Recommendation-Systems> ⭐ 2,891 | 🐛 1 | 📅 2020-02-27
+* <https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising> ⭐ 2,645 | 🐛 1 | 🌐 Python | 📅 2026-12-25
 * <https://github.com/scnu-dil/awesome-RecSys> ⭐ 284 | 🐛 0 | 🌐 TeX | 📅 2021-12-30
 * <https://paperswithcode.com/task/recommendation-systems?page=2>
 * [SIGIR (Special Interest Group on Information Retrieval)](https://sigir-ecom.github.io/)
@@ -536,4 +536,4 @@ RecSys 2020 (<https://slideslive.com/acmrecsys>)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
